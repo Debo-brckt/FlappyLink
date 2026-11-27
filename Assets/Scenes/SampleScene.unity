@@ -131,7 +131,6 @@ GameObject:
   - component: {fileID: 198952874}
   - component: {fileID: 198952873}
   - component: {fileID: 198952877}
-  - component: {fileID: 198952876}
   m_Layer: 0
   m_Name: Link
   m_TagString: Untagged
@@ -240,19 +239,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &198952876
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 198952872}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: caaac121da06841678f7287414fae4e4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  gameManagerScript: {fileID: 282151272}
 --- !u!61 &198952877
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1055,7 +1041,6 @@ GameObject:
   - component: {fileID: 851729606}
   - component: {fileID: 851729608}
   - component: {fileID: 851729607}
-  - component: {fileID: 851729609}
   m_Layer: 5
   m_Name: Score
   m_TagString: Untagged
@@ -1182,19 +1167,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851729605}
   m_CullTransparentMesh: 1
---- !u!114 &851729609
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 851729605}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9277a6b2b3a5b40bc9bc9a9d243d7577, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  scoreText: {fileID: 851729607}
 --- !u!1 &975765437
 GameObject:
   m_ObjectHideFlags: 0
@@ -1432,7 +1404,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1570251902}
-  - component: {fileID: 1570251901}
   m_Layer: 0
   m_Name: PillarSpawner
   m_TagString: Untagged
@@ -1440,21 +1411,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1570251901
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1570251900}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e2f0967a3166d41c997d59cd3386ed98, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  spawnRate: 1.5
-  pillarPrefab: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
-  spawnOffsetY: 2
 --- !u!4 &1570251902
 Transform:
   m_ObjectHideFlags: 0
