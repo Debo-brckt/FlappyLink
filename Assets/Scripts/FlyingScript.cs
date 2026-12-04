@@ -12,7 +12,7 @@ public class FlyingScript : MonoBehaviour
     
     void FixedUpdate()
     {
-        Debug.Log(_rbPlayer.linearVelocityY);
+        
 
         if (Input.GetKey(KeyCode.Space))
         {
