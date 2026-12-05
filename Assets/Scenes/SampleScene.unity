@@ -1069,7 +1069,7 @@ Transform:
   m_GameObject: {fileID: 773505892}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 15.21, y: 0, z: 0}
+  m_LocalPosition: {x: 9, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1087,8 +1087,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a4a5897dc481d824b8852f591b0288db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  spawnRate: 2
+  spawnRate: 1.5
   pillarPrefab: {fileID: 7647874940086410093, guid: 038acc319756b2d4d940d8cadd4e1aeb, type: 3}
+  spawnOffsetY: 2
 --- !u!1 &851729605
 GameObject:
   m_ObjectHideFlags: 0
@@ -1100,6 +1101,7 @@ GameObject:
   - component: {fileID: 851729606}
   - component: {fileID: 851729608}
   - component: {fileID: 851729607}
+  - component: {fileID: 851729609}
   m_Layer: 5
   m_Name: Score
   m_TagString: Untagged
@@ -1226,6 +1228,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851729605}
   m_CullTransparentMesh: 1
+--- !u!114 &851729609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851729605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aca94c999d8ed04ba413d863fca1617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreScript
+  scoreText: {fileID: 0}
 --- !u!1 &975765437
 GameObject:
   m_ObjectHideFlags: 0
